@@ -1,6 +1,6 @@
 Hi, I'm Roweida February 👋
 
-Software Developer | Data Analyst | MSc Computer Applications
+Software Developer | MSc Computer Applications
 
 I'm a software developer with 5+ years of professional experience building software solutions and data-driven applications.
 
